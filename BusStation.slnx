@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BusStation.Core/BusStation.Core.csproj" />
+  <Project Path="BusStation.Tests/BusStation.Tests.csproj" />
+</Solution>
